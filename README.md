@@ -18,7 +18,7 @@ Calculadora web para operaciones básicas con interfaz accesible, soporte de tec
 
 ## 🧱 Requisitos
 
-- Node 24.18.1 (`engines.node`: `>=24.18.1 <25`)
+- Node.js 26.15.0 LTS, fijado en `.node-version` y `.nvmrc`. También se admite Node.js 24 desde la versión 24.18.1.
 - Yarn 1.22.22
 
 ## 📦 Instalación
